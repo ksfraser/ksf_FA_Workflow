@@ -20,6 +20,7 @@ Tie into suggested purchase orders (go to draft)
 ## Relationships
 
 **Parent:** _none (root requirement)_
+**Tests:** UAT-WF-008
 
 **Children:** _none_
 

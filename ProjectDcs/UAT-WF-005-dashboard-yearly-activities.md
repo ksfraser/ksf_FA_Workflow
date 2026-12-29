@@ -1,6 +1,6 @@
 # UAT-WF-005 — UC-WF-005 — Dashboard - Yearly Activities acceptance
 
-@BABOK Related: UAT-WF-005, UC-WF-005
+@BABOK Related: UC-WF-005
 
 | | |
 |---|---|
@@ -21,8 +21,3 @@
 **When** the UAT runs,
 **Then** the use case completes.
 
-## Relationships
-
-**Parent:** `ksf_FA_Workflow/ProjectDcs/UC-WF-005-dashboard-yearly-activities.md`
-**Requirements covered:** UC-WF-005
-**Tests:** _none_

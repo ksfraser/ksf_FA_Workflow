@@ -1,6 +1,6 @@
 # UAT-WF-004 — UC-WF-004 — Dashboard - Daily Activities acceptance
 
-@BABOK Related: UAT-WF-004, UC-WF-004
+@BABOK Related: UC-WF-004
 
 | | |
 |---|---|
@@ -21,8 +21,3 @@
 **When** the UAT runs,
 **Then** the use case completes.
 
-## Relationships
-
-**Parent:** `ksf_FA_Workflow/ProjectDcs/UC-WF-004-dashboard-daily-activities.md`
-**Requirements covered:** UC-WF-004
-**Tests:** _none_

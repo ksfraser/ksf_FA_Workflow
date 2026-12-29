@@ -34,6 +34,7 @@ Generate a REMINDERS module... (related ticket)
 ## Relationships
 
 **Parent:** _none (root requirement)_
+**Tests:** UAT-WF-001
 
 **Children:** _none_
 

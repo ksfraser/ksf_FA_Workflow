@@ -1,6 +1,6 @@
 # UAT-WF-007 — UC-WF-007 — Dashboard - Weekly Activities acceptance
 
-@BABOK Related: UAT-WF-007, UC-WF-007
+@BABOK Related: UC-WF-007
 
 | | |
 |---|---|
@@ -21,8 +21,3 @@
 **When** the UAT runs,
 **Then** the use case completes.
 
-## Relationships
-
-**Parent:** `ksf_FA_Workflow/ProjectDcs/UC-WF-007-dashboard-weekly-activities.md`
-**Requirements covered:** UC-WF-007
-**Tests:** _none_

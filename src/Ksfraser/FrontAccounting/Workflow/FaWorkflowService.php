@@ -153,8 +153,8 @@ class FaWorkflowService
      * Traverse a leg: execute all actions and dispatch FA hooks.
      *
      * Dispatches:
-     *   before_<entityType>_<action>  via hook_invoke_all()
-     *   after_<entityType>_<action>   via hook_invoke_all()
+     *   <entityType>_before_<action>  via hook_invoke_all()
+     *   <entityType>_after_<action>   via hook_invoke_all()
      *
      * @param int $legId
      * @param string $fromState
@@ -224,15 +224,15 @@ class FaWorkflowService
         );
 
         // Dispatch before/after module hooks for each action.
-        // Modules register hooks named before_<entityType>_<action> and
-        // after_<entityType>_<action> (e.g. before_ticket_resolve,
-        // after_ticket_resolve) and react via hook_invoke_all() without
+        // Modules register hooks named <entityType>_before_<action> and
+        // <entityType>_after_<action> (e.g. helpdesk_before_resolve,
+        // helpdesk_after_resolve) and react via hook_invoke_all() without
         // knowing about the workflow library.
         $actions = $this->service->getActionsForLeg($legId);
         foreach ($actions as $action) {
             $actionName = $action->name ?? $action->actionType ?? 'unknown';
 
-            $beforeHook = 'before_' . strtolower($entityType) . '_' . strtolower($actionName);
+            $beforeHook = strtolower($entityType) . '_before_' . strtolower($actionName);
             $beforePayload = [
                 'hook' => $beforeHook,
                 'entity_type' => $entityType,
@@ -247,7 +247,7 @@ class FaWorkflowService
                 hook_invoke_all($beforeHook, $beforePayload);
             }
 
-            $afterHook = 'after_' . strtolower($entityType) . '_' . strtolower($actionName);
+            $afterHook = strtolower($entityType) . '_after_' . strtolower($actionName);
             $afterPayload = [
                 'hook' => $afterHook,
                 'entity_type' => $entityType,

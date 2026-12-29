@@ -1,6 +1,6 @@
 # UAT-WF-001 — UC-WF-001 — Sales Order reminders acceptance
 
-@BABOK Related: UAT-WF-001, UC-WF-001
+@BABOK Related: UC-WF-001
 
 | | |
 |---|---|
@@ -21,8 +21,3 @@
 **When** the UAT runs,
 **Then** the use case completes.
 
-## Relationships
-
-**Parent:** `ksf_FA_Workflow/ProjectDcs/UC-WF-001-sales-order-reminders.md`
-**Requirements covered:** UC-WF-001
-**Tests:** _none_

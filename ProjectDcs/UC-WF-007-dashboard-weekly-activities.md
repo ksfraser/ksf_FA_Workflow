@@ -34,6 +34,7 @@ FHS End of Week Process
 ## Relationships
 
 **Parent:** _none (root requirement)_
+**Tests:** UAT-WF-007
 
 **Children:** _none_
 

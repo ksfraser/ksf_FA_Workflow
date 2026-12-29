@@ -1,6 +1,6 @@
 # UAT-WF-003 — UC-WF-003 — Dashboard - Monthly Activities acceptance
 
-@BABOK Related: UAT-WF-003, UC-WF-003
+@BABOK Related: UC-WF-003
 
 | | |
 |---|---|
@@ -21,8 +21,3 @@
 **When** the UAT runs,
 **Then** the use case completes.
 
-## Relationships
-
-**Parent:** `ksf_FA_Workflow/ProjectDcs/UC-WF-003-dashboard-monthly-activities.md`
-**Requirements covered:** UC-WF-003
-**Tests:** _none_

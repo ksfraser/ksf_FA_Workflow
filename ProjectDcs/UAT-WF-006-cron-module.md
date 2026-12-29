@@ -1,6 +1,6 @@
 # UAT-WF-006 — UC-WF-006 — Cron Module acceptance
 
-@BABOK Related: UAT-WF-006, UC-WF-006
+@BABOK Related: UC-WF-006
 
 | | |
 |---|---|
@@ -21,8 +21,3 @@
 **When** the UAT runs,
 **Then** the use case completes.
 
-## Relationships
-
-**Parent:** `ksf_FA_Workflow/ProjectDcs/UC-WF-006-cron-module.md`
-**Requirements covered:** UC-WF-006
-**Tests:** _none_

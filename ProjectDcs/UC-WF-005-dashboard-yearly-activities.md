@@ -224,6 +224,7 @@ Income statement accounts:
 ## Relationships
 
 **Parent:** _none (root requirement)_
+**Tests:** UAT-WF-005
 
 **Children:** _none_
 
